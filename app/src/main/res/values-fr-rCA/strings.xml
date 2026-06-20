@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Visionneuse APOD de la NASA</string>
+
+    <string name="menu_home">Accueil</string>
+    <string name="menu_search">Recherche</string>
+    <string name="menu_favourites">Favoris</string>
+
+    <string name="navigation_drawer_open">Ouvrir le menu de navigation</string>
+    <string name="navigation_drawer_close">Fermer le menu de navigation</string>
+
+    <string name="title_activity_main">Visionneuse APOD de la NASA</string>
+
+    <string name="action_settings">Paramètres</string>
+
+    <string name="menu_help">Aide</string>
+</resources>

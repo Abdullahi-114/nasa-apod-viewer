@@ -1,0 +1,3 @@
+# Optional NASA API key for higher APOD API rate limits.
+# Copy this value into your local.properties file if needed.
+NASA_APOD_API_KEY=DEMO_KEY
